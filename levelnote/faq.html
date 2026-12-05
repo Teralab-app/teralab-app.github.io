@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>よくある質問｜LevelNote（レベル測量野帳アプリ）</title>
+  <meta name="description" content="LevelNote（レベルノート）のよくある質問。無料版とProの違い、料金、オフライン動作、データの保存先、CSVとExcel、単位、逆さ標尺、器械の据え替え、対応端末について。">
+  <link rel="canonical" href="https://teralab-app.github.io/levelnote/faq.html">
+  <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LevelNote">
+  <meta property="og:title" content="よくある質問｜LevelNote（レベル測量野帳アプリ）">
+  <meta property="og:description" content="無料版とProの違い、オフライン動作、データの保存先、CSV出力など。">
+  <meta property="og:url" content="https://teralab-app.github.io/levelnote/faq.html">
+  <meta property="og:image" content="https://teralab-app.github.io/levelnote/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "LevelNoteとはどんなアプリですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "LevelNote（レベルノート）は、施工現場のレベル測量をiPhoneで記録・自動計算する野帳アプリです。基準点の高さ（BM）と読み値（BS・FS）を入力すると、器高式で器械高（IH）と測点の高さ（EL）を自動計算します。開発はTeralabです。" }
+      },
+      {
+        "@type": "Question",
+        "name": "無料で使えますか？無料版とProの違いは？",
+        "acceptedAnswer": { "@type": "Answer", "text": "計測モード、測量イメージ（簡易図）、測量記録の保存・CSV出力、電卓は無料で使えます。測量記録は無料版でも件数無制限で保存できます。Proでは墨出しモード、BM（基準点）管理（登録・共有・取り込み）、現場の複数登録が使えるようになります。無料版で登録できる現場は1件までです。" }
+      },
+      {
+        "@type": "Question",
+        "name": "Proの料金はいくらですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "日本のApp Storeでは、月額100円のサブスクリプションと、1,200円の買い切りがあります。買い切りは一度購入すれば期限なく使えます。最新の価格はApp Storeでご確認ください。" }
+      },
+      {
+        "@type": "Question",
+        "name": "電波のない現場やトンネル内でも使えますか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "使えます。LevelNoteはインターネット接続なしで、計算・記録・CSV出力まですべて端末内で動作します。" }
+      },
+      {
+        "@type": "Question",
+        "name": "測量データはどこに保存されますか？機種変更のときは？",
+        "acceptedAnswer": { "@type": "Answer", "text": "データは端末内にのみ保存され、クラウド同期はありません。アプリを削除するとデータも削除されます。大切な記録はCSVで書き出して保管してください。登録した基準点（BM）は、Proの共有機能でファイルとして別の端末に移せます。" }
+      },
+      {
+        "@type": "Question",
+        "name": "CSVはExcelで開けますか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "開けます。CSVはUTF-8（BOM付き）で出力されるため、Excelで開いても日本語が文字化けしません。列はNo・BM・BS・IH・FS・ELに加えて、追加したメモ列やEL補正値列も含まれます。" }
+      },
+      {
+        "@type": "Question",
+        "name": "単位はmとmmのどちらですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "入力した数値をそのまま計算するので、mでもmmでも使えます。BM・BS・FS・ELの単位をそろえて入力してください。" }
+      },
+      {
+        "@type": "Question",
+        "name": "天井や梁下など、逆さ標尺の読みは入力できますか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "できます。テンキーの「+/-」でマイナスの読み値を入力すると、EL = IH − FS の式でそのまま計算されます。測量イメージでも逆さの標尺として表示されます。" }
+      },
+      {
+        "@type": "Question",
+        "name": "途中で器械を据え替える場合はどうしますか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "画面右上の「BM＋」で基準点を追加し、移器点の高さとそこでの後視（BS）を入力します。以降の測点は新しい器械高（IH）で計算されます。" }
+      },
+      {
+        "@type": "Question",
+        "name": "昇降式の野帳に対応していますか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "LevelNoteは器高式の野帳です。昇降式の表示には対応していません。" }
+      },
+      {
+        "@type": "Question",
+        "name": "Android版やiPad版はありますか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "LevelNoteはiPhone向けのアプリ（iOS 17.0以上）です。Android版はありません。" }
+      },
+      {
+        "@type": "Question",
+        "name": "サブスクリプションを解約するには？",
+        "acceptedAnswer": { "@type": "Answer", "text": "iPhoneの「設定」アプリでApple IDの「サブスクリプション」から解約できます。現在の期間が終了する24時間以上前までに自動更新をオフにしてください。購入済みの方は、アプリ内の「購入を復元」でProを復元できます。" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/levelnote/"><img src="/levelnote/images/icon-256.png" alt="" width="32" height="32">LevelNote</a>
+      <nav class="site-nav" aria-label="サイト内">
+        <a href="/levelnote/guide/leveling-calculation.html">器高式の計算</a>
+        <a href="/levelnote/guide/setting-out-reading.html">墨出しの読み値</a>
+        <a href="/levelnote/faq.html">よくある質問</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <p class="breadcrumb"><a href="/levelnote/">LevelNote</a> › よくある質問</p>
+    <h1>よくある質問</h1>
+
+    <dl class="faq">
+      <dt>LevelNoteとはどんなアプリですか？</dt>
+      <dd>LevelNote（レベルノート）は、施工現場のレベル測量をiPhoneで記録・自動計算する野帳アプリです。基準点の高さ（BM）と読み値（BS・FS）を入力すると、器高式で器械高（IH）と測点の高さ（EL）を自動計算します。開発はTeralabです。</dd>
+
+      <dt>無料で使えますか？無料版とProの違いは？</dt>
+      <dd>計測モード、測量イメージ（簡易図）、測量記録の保存・CSV出力、電卓は無料で使えます。測量記録は無料版でも件数無制限で保存できます。Proでは墨出しモード、BM（基準点）管理（登録・共有・取り込み）、現場の複数登録が使えるようになります。無料版で登録できる現場は1件までです。</dd>
+
+      <dt>Proの料金はいくらですか？</dt>
+      <dd>日本のApp Storeでは、月額100円のサブスクリプションと、1,200円の買い切りがあります。買い切りは一度購入すれば期限なく使えます。最新の価格はApp Storeでご確認ください。</dd>
+
+      <dt>電波のない現場やトンネル内でも使えますか？</dt>
+      <dd>使えます。LevelNoteはインターネット接続なしで、計算・記録・CSV出力まですべて端末内で動作します。</dd>
+
+      <dt>測量データはどこに保存されますか？機種変更のときは？</dt>
+      <dd>データは端末内にのみ保存され、クラウド同期はありません。アプリを削除するとデータも削除されます。大切な記録はCSVで書き出して保管してください。登録した基準点（BM）は、Proの共有機能でファイルとして別の端末に移せます。</dd>
+
+      <dt>CSVはExcelで開けますか？</dt>
+      <dd>開けます。CSVはUTF-8（BOM付き）で出力されるため、Excelで開いても日本語が文字化けしません。列はNo・BM・BS・IH・FS・ELに加えて、追加したメモ列やEL補正値列も含まれます。</dd>
+
+      <dt>単位はmとmmのどちらですか？</dt>
+      <dd>入力した数値をそのまま計算するので、mでもmmでも使えます。BM・BS・FS・ELの単位をそろえて入力してください。</dd>
+
+      <dt>天井や梁下など、逆さ標尺の読みは入力できますか？</dt>
+      <dd>できます。テンキーの「+/-」でマイナスの読み値を入力すると、EL = IH − FS の式でそのまま計算されます。測量イメージでも逆さの標尺として表示されます。詳しくは<a href="/levelnote/guide/leveling-calculation.html">器高式の計算方法</a>をご覧ください。</dd>
+
+      <dt>途中で器械を据え替える場合はどうしますか？</dt>
+      <dd>画面右上の「BM＋」で基準点を追加し、移器点の高さとそこでの後視（BS）を入力します。以降の測点は新しい器械高（IH）で計算されます。</dd>
+
+      <dt>昇降式の野帳に対応していますか？</dt>
+      <dd>LevelNoteは器高式の野帳です。昇降式の表示には対応していません。</dd>
+
+      <dt>Android版やiPad版はありますか？</dt>
+      <dd>LevelNoteはiPhone向けのアプリ（iOS 17.0以上）です。Android版はありません。</dd>
+
+      <dt>サブスクリプションを解約するには？</dt>
+      <dd>iPhoneの「設定」アプリでApple IDの「サブスクリプション」から解約できます。現在の期間が終了する24時間以上前までに自動更新をオフにしてください。購入済みの方は、アプリ内の「購入を復元」でProを復元できます。</dd>
+    </dl>
+
+    <p>ここにない質問は、<a href="https://wry-raven-43d.notion.site/LevelNote-2c80e22ba505802ca56dcb655d079b08">サポートページ</a>からお問い合わせください。</p>
+
+    <div class="cta">
+      <p>紙の野帳をiPhoneに。基本機能は無料です。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6756013665">App Storeで見る</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="/levelnote/">LevelNote</a></li>
+        <li><a href="/levelnote/guide/leveling-calculation.html">器高式の計算方法</a></li>
+        <li><a href="/levelnote/guide/setting-out-reading.html">墨出しの読み値の求め方</a></li>
+        <li><a href="/">Teralab</a></li>
+      </ul>
+      <p>© 2026 Teralab</p>
+    </div>
+  </footer>
+</body>
+</html>

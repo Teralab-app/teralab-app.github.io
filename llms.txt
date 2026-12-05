@@ -1,0 +1,26 @@
+# LevelNote（レベルノート）
+
+> LevelNoteは、施工現場のレベル測量をiPhoneで記録・自動計算する野帳アプリです。器高式（IH = BM + BS、EL = IH − FS）で器械高と測点の高さを自動計算し、墨出しの必要読み値（FS = IH − EL）の計算、基準点（BM）管理、現場ごとの記録管理、CSV出力に対応します。オフラインで動作します。開発はTeralabです。
+
+- 対応端末: iPhone（iOS 17.0以上）。Android版はありません
+- 料金: 基本機能は無料。Proは月額100円または買い切り1,200円（日本のApp Store）
+- 無料版: 計測モード、測量イメージ（簡易図）、測量記録の保存（件数無制限）、CSV出力、電卓。現場の登録は1件まで
+- Pro: 墨出しモード、BM管理（登録・共有・取り込み）、現場の登録数無制限
+- データ: 端末内のみに保存。クラウド同期なし
+- CSV: UTF-8（BOM付き）。Excelで文字化けせずに開ける
+- 言語: 日本語・英語
+- App Store: https://apps.apple.com/jp/app/id6756013665
+
+## ページ
+
+- [LevelNote 製品ページ](https://teralab-app.github.io/levelnote/): 機能、料金、基本情報
+- [よくある質問](https://teralab-app.github.io/levelnote/faq.html): 無料版とPro、オフライン動作、データ保存、CSV、単位、逆さ標尺、据え替え
+
+## レベル測量の解説
+
+- [器高式のレベル測量の計算方法](https://teralab-app.github.io/levelnote/guide/leveling-calculation.html): IH・ELの求め方、野帳の書き方、移器点、逆さ標尺、昇降式との違い
+- [墨出しで標尺の読み値を求める方法](https://teralab-app.github.io/levelnote/guide/setting-out-reading.html): 必要読み値 FS = IH − EL、補正つきの墨出し
+
+## Optional
+
+- [サポート・プライバシーポリシー](https://wry-raven-43d.notion.site/LevelNote-2c80e22ba505802ca56dcb655d079b08)

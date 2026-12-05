@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>器高式のレベル測量の計算方法｜IH・ELの求め方と例題｜LevelNote</title>
+  <meta name="description" content="器高式のレベル測量では、器械高 IH = BM + BS、測点の高さ EL = IH − FS で計算します。野帳の書き方、器械の据え替え（移器点）、逆さ標尺、昇降式との違いを例題つきで解説します。">
+  <link rel="canonical" href="https://teralab-app.github.io/levelnote/guide/leveling-calculation.html">
+  <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LevelNote">
+  <meta property="og:title" content="器高式のレベル測量の計算方法｜IH・ELの求め方と例題">
+  <meta property="og:description" content="IH = BM + BS、EL = IH − FS。器高式の計算と野帳の書き方を例題で解説。">
+  <meta property="og:url" content="https://teralab-app.github.io/levelnote/guide/leveling-calculation.html">
+  <meta property="og:image" content="https://teralab-app.github.io/levelnote/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "器高式のレベル測量の計算方法（IH・ELの求め方と例題）",
+        "description": "器高式のレベル測量では、器械高 IH = BM + BS、測点の高さ EL = IH − FS で計算する。器械の据え替え、逆さ標尺、昇降式との違いも例題で解説。",
+        "inLanguage": "ja",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "author": { "@type": "Organization", "name": "Teralab", "url": "https://teralab-app.github.io/" },
+        "publisher": { "@type": "Organization", "name": "Teralab", "url": "https://teralab-app.github.io/" },
+        "mainEntityOfPage": "https://teralab-app.github.io/levelnote/guide/leveling-calculation.html",
+        "about": { "@id": "https://teralab-app.github.io/levelnote/#app" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "LevelNote", "item": "https://teralab-app.github.io/levelnote/" },
+          { "@type": "ListItem", "position": 2, "name": "器高式のレベル測量の計算方法", "item": "https://teralab-app.github.io/levelnote/guide/leveling-calculation.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/levelnote/"><img src="/levelnote/images/icon-256.png" alt="" width="32" height="32">LevelNote</a>
+      <nav class="site-nav" aria-label="サイト内">
+        <a href="/levelnote/guide/leveling-calculation.html">器高式の計算</a>
+        <a href="/levelnote/guide/setting-out-reading.html">墨出しの読み値</a>
+        <a href="/levelnote/faq.html">よくある質問</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <p class="breadcrumb"><a href="/levelnote/">LevelNote</a> › 器高式のレベル測量の計算方法</p>
+    <h1>器高式のレベル測量の計算方法<br>（IH・ELの求め方と例題）</h1>
+
+    <div class="summary">
+      <p><strong>結論：</strong>器高式では、まず基準点の高さに後視の読みを足して<strong>器械高（IH）</strong>を求め、そこから各測点の前視の読みを引いて<strong>高さ（EL）</strong>を求めます。</p>
+      <div class="formula">IH = BM + BS<br>EL = IH − FS</div>
+    </div>
+
+    <h2>用語</h2>
+    <table>
+      <thead><tr><th>略語</th><th>呼び方</th><th>意味</th></tr></thead>
+      <tbody>
+        <tr><td>BM</td><td>ベンチマーク、基準点</td><td>高さが分かっている点。その高さ（地盤高）</td></tr>
+        <tr><td>BS</td><td>後視（こうし、バックサイト）</td><td>基準点に立てた標尺の読み</td></tr>
+        <tr><td>IH</td><td>器械高（きかいだか）</td><td>レベルの視準線の高さ。IH = BM + BS</td></tr>
+        <tr><td>FS</td><td>前視（ぜんし、フォアサイト）</td><td>高さを知りたい測点に立てた標尺の読み</td></tr>
+        <tr><td>EL</td><td>標高、地盤高</td><td>測点の高さ。EL = IH − FS</td></tr>
+        <tr><td>TP</td><td>移器点（いきてん）、盛替点</td><td>器械を据え替えるときに、前後で読みをつなぐ点</td></tr>
+      </tbody>
+    </table>
+
+    <h2>考え方</h2>
+    <p>レベル（水準器械）は、水平な視準線を作ります。基準点に立てた標尺を読むと、「基準点の高さ＋読み」が視準線の高さ、つまり器械高（IH）になります。</p>
+    <p>同じ視準線で別の測点の標尺を読むと、「視準線の高さ−読み」がその測点の高さ（EL）です。読みが大きいほど測点は低く、小さいほど高くなります。</p>
+
+    <h2>例題1：基本の計算</h2>
+    <p>基準点 BM = 65（単位はmm）。基準点の標尺を読んだら BS = 1495 でした。</p>
+    <div class="formula">IH = 65 + 1495 = 1560</div>
+    <p>続けて測点1〜3の標尺を読み、EL = 1560 − FS で計算します。</p>
+    <table>
+      <thead><tr><th>測点</th><th class="num">BM</th><th class="num">BS</th><th class="num">IH</th><th class="num">FS</th><th class="num">EL</th></tr></thead>
+      <tbody>
+        <tr><td>基準点</td><td class="num">65</td><td class="num">1495</td><td class="num">1560</td><td class="num">−</td><td class="num">−</td></tr>
+        <tr><td>1</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">2041</td><td class="num">−481</td></tr>
+        <tr><td>2</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">2084</td><td class="num">−524</td></tr>
+        <tr><td>3</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1520</td><td class="num">40</td></tr>
+      </tbody>
+    </table>
+    <p>この表の形が、器高式の野帳の基本の書き方です。1回の据え付けで、IHを1つ求めれば何点でも測れるのが器高式の利点です。</p>
+
+    <h2>例題2：器械を据え替える（移器点）</h2>
+    <p>見通しが悪くなったり距離が遠くなったりしたら、器械を移動します。その前に、移動後も見える点（移器点）を前視で読んでELを確定させ、移動後にその点を後視で読み直して新しいIHを求めます。</p>
+    <p>例題1の測点3（EL = 40）を移器点にして、器械を移動したとします。</p>
+    <div class="formula">新しい IH = 40 + 1210 = 1250<br>測点4 の EL = 1250 − 1385 = −135</div>
+    <table>
+      <thead><tr><th>測点</th><th class="num">BM</th><th class="num">BS</th><th class="num">IH</th><th class="num">FS</th><th class="num">EL</th></tr></thead>
+      <tbody>
+        <tr><td>基準点</td><td class="num">65</td><td class="num">1495</td><td class="num">1560</td><td class="num">−</td><td class="num">−</td></tr>
+        <tr><td>3（移器点）</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1520</td><td class="num">40</td></tr>
+        <tr><td>3（据え替え後）</td><td class="num">40</td><td class="num">1210</td><td class="num">1250</td><td class="num">−</td><td class="num">−</td></tr>
+        <tr><td>4</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1385</td><td class="num">−135</td></tr>
+      </tbody>
+    </table>
+
+    <h2>例題3：天井や梁下を測る（逆さ標尺）</h2>
+    <p>梁下や天井など、視準線より上にある点は、標尺を逆さにして当てて読みます。このとき読みを<strong>マイナス</strong>として扱えば、同じ式で計算できます。</p>
+    <div class="formula">FS = −830 のとき EL = 1560 − (−830) = 2390</div>
+
+    <h2>器高式と昇降式の違い</h2>
+    <table>
+      <thead><tr><th></th><th>器高式</th><th>昇降式</th></tr></thead>
+      <tbody>
+        <tr><th>計算</th><td>IHを求めてから、各点を IH − FS で計算</td><td>隣り合う点の読みの差（昇・降）を順に足していく</td></tr>
+        <tr><th>向いている場面</th><td>1回の据え付けで多くの点を測る施工現場（中間点が多い）</td><td>長い距離を順に結ぶ水準測量</td></tr>      </tbody>
+    </table>
+    <p>施工現場の高さ確認や墨出しでは、計算が速く、野帳も見やすい器高式が多く使われます。</p>
+
+    <h2>LevelNoteなら計算は自動</h2>
+    <p><a href="/levelnote/">LevelNote</a>は、このページで紹介した器高式の計算をiPhoneで自動化する野帳アプリです。BMとBSを入れるとIHが、FSを入れるとELがその場で表示されます。据え替えは「BM＋」で基準点を追加、逆さ標尺は「+/-」キーでマイナスの読みを入力できます。記録はCSVで書き出してExcelで使えます。</p>
+
+    <div class="cta">
+      <p>器高式の野帳をiPhoneで。基本機能は無料です。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6756013665">App Storeで見る</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="/levelnote/">LevelNote</a></li>
+        <li><a href="/levelnote/guide/setting-out-reading.html">墨出しの読み値の求め方</a></li>
+        <li><a href="/levelnote/faq.html">よくある質問</a></li>
+        <li><a href="/">Teralab</a></li>
+      </ul>
+      <p>© 2026 Teralab</p>
+    </div>
+  </footer>
+</body>
+</html>

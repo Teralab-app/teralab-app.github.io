@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LevelNote（レベルノート）｜現場向けレベル測量野帳アプリ（iPhone）</title>
+  <meta name="description" content="LevelNote（レベルノート）は、施工現場のレベル測量をiPhoneで記録・自動計算する野帳アプリです。BM・BSを入力すると器械高（IH）を、FSを入力すると高さ（EL）を器高式で自動計算。墨出しの必要読み値、BM管理、CSV出力にも対応。オフラインで動作します。">
+  <link rel="canonical" href="https://teralab-app.github.io/levelnote/">
+  <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <meta name="apple-itunes-app" content="app-id=6756013665">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LevelNote">
+  <meta property="og:title" content="LevelNote（レベルノート）｜現場向けレベル測量野帳アプリ">
+  <meta property="og:description" content="BM・BSを入力するだけでIH・ELを自動計算。紙の野帳をiPhoneに置き換える、施工現場向けのレベル測量アプリです。">
+  <meta property="og:url" content="https://teralab-app.github.io/levelnote/">
+  <meta property="og:image" content="https://teralab-app.github.io/levelnote/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://teralab-app.github.io/levelnote/#app",
+        "name": "LevelNote",
+        "alternateName": ["レベルノート", "LevelNote 野帳アプリ", "現場向けレベル測量野帳アプリ LevelNote"],
+        "description": "施工現場のレベル測量（器高式）をiPhoneで記録・自動計算する野帳アプリ。BM・BSから器械高（IH）、FSから高さ（EL）を自動計算し、墨出しの必要読み値計算、基準点（BM）管理、現場ごとの記録管理、CSV出力に対応。オフラインで動作する。",
+        "url": "https://teralab-app.github.io/levelnote/",
+        "image": "https://teralab-app.github.io/levelnote/images/icon-256.png",
+        "screenshot": [
+          "https://teralab-app.github.io/levelnote/images/screen-01.jpg",
+          "https://teralab-app.github.io/levelnote/images/screen-02.jpg",
+          "https://teralab-app.github.io/levelnote/images/screen-04.jpg",
+          "https://teralab-app.github.io/levelnote/images/screen-06.jpg"
+        ],
+        "operatingSystem": "iOS 17.0以上",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "レベル測量・野帳",
+        "inLanguage": ["ja", "en"],
+        "installUrl": "https://apps.apple.com/jp/app/id6756013665",
+        "downloadUrl": "https://apps.apple.com/jp/app/id6756013665",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "無料版",
+            "price": "0",
+            "priceCurrency": "JPY"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro（月額サブスクリプション）",
+            "price": "100",
+            "priceCurrency": "JPY"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro（買い切り）",
+            "price": "1200",
+            "priceCurrency": "JPY"
+          }
+        ],
+        "featureList": [
+          "器高式による器械高（IH）・高さ（EL）の自動計算",
+          "墨出しの必要読み値（FS）の自動計算（Pro）",
+          "複数基準点（器械の据え替え）対応",
+          "メモ列・EL補正値列・写真列の追加",
+          "測量イメージ（簡易図）の表示と画像出力",
+          "基準点（BM）の登録・写真管理・共有（Pro）",
+          "現場ごとの記録管理",
+          "CSV出力（UTF-8 BOM付き、Excel対応）",
+          "オフライン動作",
+          "日本語・英語UI"
+        ],
+        "publisher": { "@id": "https://teralab-app.github.io/#org" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://teralab-app.github.io/#org",
+        "name": "Teralab",
+        "url": "https://teralab-app.github.io/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/levelnote/"><img src="/levelnote/images/icon-256.png" alt="" width="32" height="32">LevelNote</a>
+      <nav class="site-nav" aria-label="サイト内">
+        <a href="/levelnote/guide/leveling-calculation.html">器高式の計算</a>
+        <a href="/levelnote/guide/setting-out-reading.html">墨出しの読み値</a>
+        <a href="/levelnote/faq.html">よくある質問</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img class="banner" src="/levelnote/images/header.jpg" alt="LevelNoteのロゴとアプリアイコン" width="1600" height="686">
+        <h1>LevelNote（レベルノート）<br>現場向けレベル測量野帳アプリ</h1>
+        <p class="lead">LevelNoteは、施工現場のレベル測量をiPhoneで記録・自動計算する<strong>デジタル野帳</strong>です。基準点の高さ（BM）と読み値（BS・FS）を入力するだけで、<strong>器械高（IH）と測点の高さ（EL）を器高式で自動計算</strong>します。紙の野帳と同じ感覚で使え、電波のない現場でもオフラインで動作します。</p>
+        <p><a class="btn" href="https://apps.apple.com/jp/app/id6756013665">App Storeで見る</a></p>
+        <p class="note">iPhone対応（iOS 17.0以上）／基本機能は無料／開発：Teralab</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <h2>LevelNoteでできること</h2>
+      <img class="overview" src="/levelnote/images/og.jpg" alt="LevelNoteの概要。読み値入力で自動計算、カスタムキーで快適操作、測量記録を簡単出力、Pro機能でもっと便利に" width="1200" height="800" loading="lazy">
+      <ul class="features">
+        <li>
+          <h3>計測モード</h3>
+          <p>BMとBSを入れると IH = BM + BS、FSを入れると EL = IH − FS を自動計算。器械を据え替えるときは基準点を追加して続けて測れます。マイナスの読み値（逆さ標尺）も入力できます。</p>
+        </li>
+        <li>
+          <h3>墨出しモード<span class="tag">Pro</span></h3>
+          <p>目標の高さ（EL）を入れると、標尺で読むべき値（必要読み値 FS = IH − EL）を自動計算。EL補正値列で「＋○○mm」の墨出しにも対応します。</p>
+        </li>
+        <li>
+          <h3>測量イメージ（簡易図）</h3>
+          <p>器械・標尺・視準線・各測点の高さを簡易図で表示。横向き表示や画像出力もできます。</p>
+        </li>
+        <li>
+          <h3>BM管理<span class="tag">Pro</span></h3>
+          <p>よく使う基準点を、名前・高さ・写真・備考つきで登録。計測や墨出しで一覧から呼び出せ、ファイルで他の担当者と共有できます。</p>
+        </li>
+        <li>
+          <h3>現場ごとの記録管理</h3>
+          <p>測量記録とBMを現場ごとに整理。保存した記録はあとから再開・追記できます。測量記録は無料版でも件数無制限です。</p>
+        </li>
+        <li>
+          <h3>CSV出力</h3>
+          <p>測点データをCSV（UTF-8・BOM付き）で書き出し。Excelでそのまま開けるので、集計や提出書類づくりに使えます。</p>
+        </li>
+      </ul>
+
+      <div class="gallery">
+        <figure><img src="/levelnote/images/screen-01.jpg" alt="計測画面。BM・BS・IH・FS・ELの表とテンキー" width="480" height="1043" loading="lazy"><figcaption>計測画面</figcaption></figure>
+        <figure><img src="/levelnote/images/screen-04.jpg" alt="ホーム画面。計測・墨出し・測量記録・BM管理のメニュー" width="480" height="1043" loading="lazy"><figcaption>ホーム画面</figcaption></figure>
+        <figure><img src="/levelnote/images/screen-02.jpg" alt="測量イメージ（簡易図）の表示" width="480" height="1043" loading="lazy"><figcaption>測量イメージ（簡易図）</figcaption></figure>
+        <figure><img src="/levelnote/images/screen-06.jpg" alt="BM詳細画面。測点名・EL・写真・備考" width="480" height="1043" loading="lazy"><figcaption>BM管理</figcaption></figure>
+      </div>
+
+      <h2>こんな方におすすめ</h2>
+      <ul>
+        <li>建設・土木・建築の現場で、レベル測量をする方</li>
+        <li>施工管理・品質管理で、高さの確認や墨出しをする方</li>
+        <li>紙の野帳からの転記や、電卓での計算ミスを減らしたい方</li>
+        <li>チームで基準点（BM）の情報を共有したい方</li>
+      </ul>
+
+      <h2>料金</h2>
+      <table>
+        <thead>
+          <tr><th>プラン</th><th>料金</th><th>使える機能</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>無料版</td><td>0円</td><td>計測モード、測量イメージ、測量記録の保存（件数無制限）、CSV出力、電卓、現場の登録は1件まで</td></tr>
+          <tr><td>Pro（月額）</td><td>月額100円</td><td rowspan="2">無料版の全機能に加えて、墨出しモード、BM管理（登録・共有・取り込み）、現場の登録数無制限</td></tr>
+          <tr><td>Pro（買い切り）</td><td>1,200円</td></tr>
+        </tbody>
+      </table>
+      <p class="note">価格は日本のApp Storeでの税込価格です。最新の価格はApp Storeでご確認ください。</p>
+
+      <h2>基本情報</h2>
+      <table>
+        <tbody>
+          <tr><th>アプリ名</th><td>LevelNote（レベルノート）</td></tr>
+          <tr><th>対応端末</th><td>iPhone（iOS 17.0以上）</td></tr>
+          <tr><th>計算方式</th><td>器高式（IH = BM + BS、EL = IH − FS）</td></tr>
+          <tr><th>通信</th><td>不要（オフラインで動作）</td></tr>
+          <tr><th>データの保存先</th><td>端末内のみ（クラウド同期なし）</td></tr>
+          <tr><th>出力形式</th><td>CSV（UTF-8 BOM付き）、測量イメージのPNG画像、BM共有ファイル</td></tr>
+          <tr><th>表示言語</th><td>日本語・英語</td></tr>
+          <tr><th>開発</th><td>Teralab</td></tr>
+        </tbody>
+      </table>
+
+      <h2>レベル測量の解説</h2>
+      <ul>
+        <li><a href="/levelnote/guide/leveling-calculation.html">器高式のレベル測量の計算方法（IH・ELの求め方と例題）</a></li>
+        <li><a href="/levelnote/guide/setting-out-reading.html">墨出しで標尺の読み値を求める方法（必要読み値 FS = IH − EL）</a></li>
+        <li><a href="/levelnote/faq.html">LevelNoteのよくある質問</a></li>
+      </ul>
+
+      <div class="cta">
+        <p>紙の野帳をiPhoneに。基本機能は無料で使えます。</p>
+        <a class="btn" href="https://apps.apple.com/jp/app/id6756013665">App Storeで見る</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="/levelnote/">LevelNote</a></li>
+        <li><a href="/levelnote/faq.html">よくある質問</a></li>
+        <li><a href="https://wry-raven-43d.notion.site/LevelNote-2c80e22ba505802ca56dcb655d079b08">サポート・プライバシーポリシー</a></li>
+        <li><a href="/">Teralab</a></li>
+      </ul>
+      <p>© 2026 Teralab</p>
+    </div>
+  </footer>
+</body>
+</html>

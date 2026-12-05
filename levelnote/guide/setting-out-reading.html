@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>墨出しで標尺の読み値を求める方法｜必要読み値 FS = IH − EL｜LevelNote</title>
+  <meta name="description" content="レベルで高さの墨出しをするときは、器械高（IH）から目標の高さ（EL）を引いた値が、標尺で読むべき値（必要読み値）になります。FL+1000の陸墨のような補正つきの例も解説します。">
+  <link rel="canonical" href="https://teralab-app.github.io/levelnote/guide/setting-out-reading.html">
+  <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LevelNote">
+  <meta property="og:title" content="墨出しで標尺の読み値を求める方法｜必要読み値 FS = IH − EL">
+  <meta property="og:description" content="目標の高さに墨を出すときの標尺の読み値の求め方を、例題で解説。">
+  <meta property="og:url" content="https://teralab-app.github.io/levelnote/guide/setting-out-reading.html">
+  <meta property="og:image" content="https://teralab-app.github.io/levelnote/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "墨出しで標尺の読み値を求める方法（必要読み値 FS = IH − EL）",
+        "description": "レベルで高さの墨出しをするときは、器械高（IH）から目標の高さ（EL）を引いた値が標尺で読むべき値になる。補正つきの例も解説。",
+        "inLanguage": "ja",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "author": { "@type": "Organization", "name": "Teralab", "url": "https://teralab-app.github.io/" },
+        "publisher": { "@type": "Organization", "name": "Teralab", "url": "https://teralab-app.github.io/" },
+        "mainEntityOfPage": "https://teralab-app.github.io/levelnote/guide/setting-out-reading.html",
+        "about": { "@id": "https://teralab-app.github.io/levelnote/#app" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "LevelNote", "item": "https://teralab-app.github.io/levelnote/" },
+          { "@type": "ListItem", "position": 2, "name": "墨出しで標尺の読み値を求める方法", "item": "https://teralab-app.github.io/levelnote/guide/setting-out-reading.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/levelnote/"><img src="/levelnote/images/icon-256.png" alt="" width="32" height="32">LevelNote</a>
+      <nav class="site-nav" aria-label="サイト内">
+        <a href="/levelnote/guide/leveling-calculation.html">器高式の計算</a>
+        <a href="/levelnote/guide/setting-out-reading.html">墨出しの読み値</a>
+        <a href="/levelnote/faq.html">よくある質問</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <p class="breadcrumb"><a href="/levelnote/">LevelNote</a> › 墨出しで標尺の読み値を求める方法</p>
+    <h1>墨出しで標尺の読み値を求める方法<br>（必要読み値 FS = IH − EL）</h1>
+
+    <div class="summary">
+      <p><strong>結論：</strong>目標の高さに墨を出すときは、器械高（IH）から目標の高さ（EL）を引いた値が、標尺で読むべき値（必要読み値）です。標尺を上下させて、その値が読める位置が目標の高さです。</p>
+      <div class="formula">IH = BM + BS<br>必要読み値 FS = IH − 目標EL</div>
+    </div>
+
+    <h2>手順</h2>
+    <ol>
+      <li>基準点（BM）に標尺を立てて後視（BS）を読み、器械高 IH = BM + BS を求める。</li>
+      <li>墨を出したい高さ（目標EL）ごとに、必要読み値 FS = IH − 目標EL を計算する。</li>
+      <li>墨を出す位置で標尺を上下させ、レベルで必要読み値が読めた位置に印を付ける。標尺の底がその高さです。</li>
+    </ol>
+    <p>これは<a href="/levelnote/guide/leveling-calculation.html">器高式の計算</a>（EL = IH − FS）を、FSについて解き直したものです。</p>
+
+    <h2>例題1：複数の高さに墨を出す</h2>
+    <p>基準点 BM = 65、後視 BS = 1495（単位はmm）とします。</p>
+    <div class="formula">IH = 65 + 1495 = 1560</div>
+    <table>
+      <thead><tr><th>測点</th><th class="num">目標EL</th><th class="num">必要読み値 FS</th><th>計算</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td class="num">0</td><td class="num">1560</td><td>1560 − 0</td></tr>
+        <tr><td>2</td><td class="num">−500</td><td class="num">2060</td><td>1560 − (−500)</td></tr>
+        <tr><td>3</td><td class="num">300</td><td class="num">1260</td><td>1560 − 300</td></tr>
+      </tbody>
+    </table>
+    <p>目標が低いほど読み値は大きく、高いほど小さくなります。読み値がマイナスになるときは、目標が視準線より上にあるので、逆さ標尺で墨を出します。</p>
+
+    <h2>例題2：基準から一定量上げた位置に墨を出す（補正つき）</h2>
+    <p>床仕上げ（FL）から1000mm上に陸墨（ろくずみ）を出すように、目標の高さから一定量ずらした位置に墨を出すことがあります。この場合は、補正値を目標ELに足してから引きます。</p>
+    <div class="formula">必要読み値 FS = IH − (目標EL + 補正値)</div>
+    <p>IH = 1560、FL の EL = 0、補正値 +1000 のとき：</p>
+    <div class="formula">FS = 1560 − (0 + 1000) = 560</div>
+
+    <h2>よくあるミス</h2>
+    <ul>
+      <li><strong>符号の間違い：</strong>目標ELがマイナスのとき、引き算が足し算になる点を間違えやすい。</li>
+      <li><strong>器械を動かしたのにIHを更新していない：</strong>据え替えたら必ず後視を読み直してIHを求め直す。</li>
+      <li><strong>単位の混在：</strong>mとmmを混ぜない。BM・BS・目標ELをすべて同じ単位にそろえる。</li>
+    </ul>
+
+    <h2>LevelNoteの墨出しモード</h2>
+    <p><a href="/levelnote/">LevelNote</a>の墨出しモード（Pro）では、BMとBSを入れてIHを求めたあと、目標のELを入力するだけで必要読み値（FS）が自動で表示されます。EL補正値列を追加すれば、例題2のような補正つきの読み値も自動計算されます。登録済みの基準点（BM）を一覧から呼び出すこともできます。</p>
+
+    <div class="cta">
+      <p>墨出しの読み値計算をiPhoneで。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6756013665">App Storeで見る</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="/levelnote/">LevelNote</a></li>
+        <li><a href="/levelnote/guide/leveling-calculation.html">器高式の計算方法</a></li>
+        <li><a href="/levelnote/faq.html">よくある質問</a></li>
+        <li><a href="/">Teralab</a></li>
+      </ul>
+      <p>© 2026 Teralab</p>
+    </div>
+  </footer>
+</body>
+</html>
