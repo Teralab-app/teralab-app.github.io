@@ -3,64 +3,64 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://teralab-app.github.io/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
 
   <url>
     <loc>https://teralab-app.github.io/levelnote/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/"/>
   </url>
   <url>
     <loc>https://teralab-app.github.io/levelnote/en/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/"/>
   </url>
   <url>
     <loc>https://teralab-app.github.io/levelnote/faq.html</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/faq.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/faq.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/faq.html"/>
   </url>
   <url>
     <loc>https://teralab-app.github.io/levelnote/en/faq.html</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/faq.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/faq.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/faq.html"/>
   </url>
-  <url><loc>https://teralab-app.github.io/levelnote/guide/leveling-calculation.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://teralab-app.github.io/levelnote/guide/setting-out-reading.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://teralab-app.github.io/levelnote/guide/leveling-calculation.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://teralab-app.github.io/levelnote/guide/setting-out-reading.html</loc><lastmod>2026-12-09</lastmod></url>
 
   <url>
     <loc>https://teralab-app.github.io/pitchboard/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/pitchboard/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/pitchboard/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/pitchboard/"/>
   </url>
   <url>
     <loc>https://teralab-app.github.io/pitchboard/ja/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/pitchboard/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/pitchboard/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/pitchboard/"/>
   </url>
   <url>
     <loc>https://teralab-app.github.io/pitchboard/faq.html</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/pitchboard/faq.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/pitchboard/ja/faq.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/pitchboard/faq.html"/>
   </url>
   <url>
     <loc>https://teralab-app.github.io/pitchboard/ja/faq.html</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/pitchboard/faq.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/pitchboard/ja/faq.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/pitchboard/faq.html"/>
