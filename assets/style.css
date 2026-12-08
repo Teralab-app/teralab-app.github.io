@@ -54,9 +54,14 @@ img { max-width: 100%; height: auto; }
   text-decoration: none;
 }
 .brand img { width: 32px; height: 32px; border-radius: 8px; }
-.site-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.9rem; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.9rem; align-items: center; }
 .site-nav a { color: var(--muted); text-decoration: none; }
 .site-nav a:hover { color: var(--accent-dark); }
+.lang-switch { display: inline-flex; gap: 8px; align-items: center; margin-left: 8px; font-size: 0.85rem; }
+.lang-switch a { color: var(--muted); text-decoration: none; }
+.lang-switch a[aria-current="page"] { color: var(--text); font-weight: 700; }
+.lang-switch a:hover { color: var(--accent-dark); }
+.lang-switch .sep { color: var(--line); }
 
 .site-footer {
   margin-top: 64px;

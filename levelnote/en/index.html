@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LevelNote｜Level surveying field-note app for job sites (iPhone)</title>
+  <meta name="description" content="LevelNote is an iPhone field-note app that records and auto-calculates level surveying on construction sites. Enter BM and BS to get instrument height (IH); enter FS to get elevation (EL) using the height-of-instrument method. Setting-out readings, BM management, CSV export, and offline use.">
+  <link rel="canonical" href="https://teralab-app.github.io/levelnote/en/">
+  <link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/">
+  <link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/">
+  <link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/">
+  <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <meta name="apple-itunes-app" content="app-id=6756013665">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LevelNote">
+  <meta property="og:title" content="LevelNote｜Level surveying field-note app for job sites">
+  <meta property="og:description" content="Enter BM and BS to auto-calculate IH and EL. A level surveying app that replaces paper field notes on the iPhone.">
+  <meta property="og:url" content="https://teralab-app.github.io/levelnote/en/">
+  <meta property="og:image" content="https://teralab-app.github.io/levelnote/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://teralab-app.github.io/levelnote/en/#app",
+        "name": "LevelNote",
+        "alternateName": ["LevelNote field-note app", "Level surveying field-note app LevelNote"],
+        "description": "An iPhone field-note app that records and auto-calculates level surveying (height-of-instrument method) on construction sites. Calculates instrument height (IH) from BM and BS, and elevation (EL) from FS. Supports setting-out required readings, benchmark (BM) management, per-site record management, and CSV export. Works offline.",
+        "url": "https://teralab-app.github.io/levelnote/en/",
+        "image": "https://teralab-app.github.io/levelnote/images/icon-256.png",
+        "screenshot": [
+          "https://teralab-app.github.io/levelnote/images/screen-01.jpg",
+          "https://teralab-app.github.io/levelnote/images/screen-02.jpg",
+          "https://teralab-app.github.io/levelnote/images/screen-04.jpg",
+          "https://teralab-app.github.io/levelnote/images/screen-06.jpg"
+        ],
+        "operatingSystem": "iOS 17.0 or later",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Level surveying / field notes",
+        "inLanguage": ["en", "ja"],
+        "installUrl": "https://apps.apple.com/us/app/id6756013665",
+        "downloadUrl": "https://apps.apple.com/us/app/id6756013665",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (monthly subscription)",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (one-time purchase)",
+            "priceCurrency": "USD"
+          }
+        ],
+        "featureList": [
+          "Auto-calculate instrument height (IH) and elevation (EL) with the height-of-instrument method",
+          "Auto-calculate required setting-out reading (FS) (Pro)",
+          "Multiple benchmarks (instrument moves)",
+          "Memo columns, EL offset columns, and photo columns",
+          "Survey diagram (simple sketch) display and image export",
+          "Benchmark (BM) registration, photos, and sharing (Pro)",
+          "Per-site record management",
+          "CSV export (UTF-8 with BOM, Excel-ready)",
+          "Offline use",
+          "Japanese and English UI"
+        ],
+        "publisher": { "@id": "https://teralab-app.github.io/#org" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://teralab-app.github.io/#org",
+        "name": "Teralab",
+        "url": "https://teralab-app.github.io/"
+      }
+    ]
+  }
+  </script>
+  <script src="/assets/lang.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/levelnote/en/"><img src="/levelnote/images/icon-256.png" alt="" width="32" height="32">LevelNote</a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="/levelnote/guide/leveling-calculation.html">HI method</a>
+        <a href="/levelnote/guide/setting-out-reading.html">Setting-out reading</a>
+        <a href="/levelnote/en/faq.html">FAQ</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="/levelnote/en/" data-lang-switch="en" aria-current="page">English</a>
+          <span class="sep">/</span>
+          <a href="/levelnote/" data-lang-switch="ja">日本語</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img class="banner" src="/levelnote/images/header.jpg" alt="LevelNote logo and app icon" width="1600" height="686">
+        <h1>LevelNote<br>Level surveying field-note app for job sites</h1>
+        <p class="lead">LevelNote is a <strong>digital field book</strong> that records and auto-calculates level surveying on construction sites with your iPhone. Enter the benchmark elevation (BM) and readings (BS / FS), and it <strong>auto-calculates instrument height (IH) and point elevation (EL) with the height-of-instrument method</strong>. It feels like a paper field book and works offline—even with no signal.</p>
+        <p><a class="btn" href="https://apps.apple.com/us/app/id6756013665">View on the App Store</a></p>
+        <p class="note">iPhone (iOS 17.0 or later) / Core features free / Built by Teralab</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <h2>What you can do with LevelNote</h2>
+      <img class="overview" src="/levelnote/images/og.jpg" alt="LevelNote overview: auto-calculate from readings, custom keypad for fast input, easy export of survey records, more with Pro" width="1200" height="800" loading="lazy">
+      <ul class="features">
+        <li>
+          <h3>Survey mode</h3>
+          <p>Enter BM and BS to get IH = BM + BS; enter FS to get EL = IH − FS. When you move the instrument, add another benchmark and keep measuring. Negative readings (inverted staff) are supported.</p>
+        </li>
+        <li>
+          <h3>Setting-out mode<span class="tag">Pro</span></h3>
+          <p>Enter the target elevation (EL) to auto-calculate the staff reading you need (required FS = IH − EL). An EL offset column also supports setting out “+○○ mm” marks.</p>
+        </li>
+        <li>
+          <h3>Survey diagram (simple sketch)</h3>
+          <p>Shows the instrument, staff, line of sight, and each point’s elevation as a simple diagram. Landscape view and image export are available.</p>
+        </li>
+        <li>
+          <h3>BM management<span class="tag">Pro</span></h3>
+          <p>Register frequently used benchmarks with name, elevation, photo, and notes. Call them up from a list in Survey or Setting-out mode, and share them with teammates via file.</p>
+        </li>
+        <li>
+          <h3>Per-site record management</h3>
+          <p>Organize survey records and BMs by site. Saved records can be reopened and appended later. Survey records are unlimited even on the free plan.</p>
+        </li>
+        <li>
+          <h3>CSV export</h3>
+          <p>Export point data as CSV (UTF-8 with BOM). Opens directly in Excel for summaries and deliverables.</p>
+        </li>
+      </ul>
+
+      <div class="gallery">
+        <figure><img src="/levelnote/images/screen-01.jpg" alt="Survey screen with BM, BS, IH, FS, EL table and keypad" width="480" height="1043" loading="lazy"><figcaption>Survey screen</figcaption></figure>
+        <figure><img src="/levelnote/images/screen-04.jpg" alt="Home screen with Survey, Setting-out, Records, and BM management menus" width="480" height="1043" loading="lazy"><figcaption>Home screen</figcaption></figure>
+        <figure><img src="/levelnote/images/screen-02.jpg" alt="Survey diagram (simple sketch) view" width="480" height="1043" loading="lazy"><figcaption>Survey diagram</figcaption></figure>
+        <figure><img src="/levelnote/images/screen-06.jpg" alt="BM detail screen with point name, EL, photo, and notes" width="480" height="1043" loading="lazy"><figcaption>BM management</figcaption></figure>
+      </div>
+
+      <h2>Who it’s for</h2>
+      <ul>
+        <li>Anyone doing level surveying on construction, civil, or building sites</li>
+        <li>Site and quality managers who check elevations and set out marks</li>
+        <li>Anyone who wants fewer transcription and calculator mistakes than with paper field notes</li>
+        <li>Teams that need to share benchmark (BM) information</li>
+      </ul>
+
+      <h2>Pricing</h2>
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Price</th><th>Features</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Free</td><td>$0</td><td>Survey mode, survey diagram, saving survey records (unlimited), CSV export, calculator; up to 1 site</td></tr>
+          <tr><td>Pro (monthly)</td><td>See App Store</td><td rowspan="2">Everything in Free, plus Setting-out mode, BM management (register / share / import), unlimited sites</td></tr>
+          <tr><td>Pro (one-time)</td><td>See App Store</td></tr>
+        </tbody>
+      </table>
+      <p class="note">In the Japan App Store, Pro is ¥100/month or ¥1,200 one-time (tax included). Prices in the US and other regions vary. Check the App Store for the latest pricing in your country.</p>
+
+      <h2>Basics</h2>
+      <table>
+        <tbody>
+          <tr><th>App name</th><td>LevelNote</td></tr>
+          <tr><th>Devices</th><td>iPhone (iOS 17.0 or later)</td></tr>
+          <tr><th>Calculation method</th><td>Height of instrument (IH = BM + BS, EL = IH − FS)</td></tr>
+          <tr><th>Network</th><td>Not required (works offline)</td></tr>
+          <tr><th>Data storage</th><td>On device only (no cloud sync)</td></tr>
+          <tr><th>Export formats</th><td>CSV (UTF-8 with BOM), survey diagram PNG, BM share file</td></tr>
+          <tr><th>Languages</th><td>Japanese and English</td></tr>
+          <tr><th>Developer</th><td>Teralab</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Level surveying guides</h2>
+      <p class="note">Guides are currently available in Japanese only.</p>
+      <ul>
+        <li><a href="/levelnote/guide/leveling-calculation.html">Height-of-instrument leveling calculations (how to find IH and EL, with examples)</a> <span class="note">(Japanese)</span></li>
+        <li><a href="/levelnote/guide/setting-out-reading.html">Finding the staff reading for setting out (required FS = IH − EL)</a> <span class="note">(Japanese)</span></li>
+        <li><a href="/levelnote/en/faq.html">LevelNote FAQ</a></li>
+      </ul>
+
+      <div class="cta">
+        <p>Paper field notes on your iPhone. Core features are free.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/id6756013665">View on the App Store</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="/levelnote/en/">LevelNote</a></li>
+        <li><a href="/levelnote/en/faq.html">FAQ</a></li>
+        <li><a href="https://wry-raven-43d.notion.site/LevelNote-2c80e22ba505802ca56dcb655d079b08">Support &amp; Privacy Policy</a></li>
+        <li><a href="/">Teralab</a></li>
+      </ul>
+      <p>© 2026 Teralab</p>
+    </div>
+  </footer>
+</body>
+</html>

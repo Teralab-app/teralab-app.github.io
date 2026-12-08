@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ｜LevelNote (level surveying field-note app)</title>
+  <meta name="description" content="LevelNote FAQ: Free vs Pro, pricing, offline use, where data is stored, CSV and Excel, units, inverted staff, moving the instrument, and supported devices.">
+  <link rel="canonical" href="https://teralab-app.github.io/levelnote/en/faq.html">
+  <link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/faq.html">
+  <link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/faq.html">
+  <link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/faq.html">
+  <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LevelNote">
+  <meta property="og:title" content="FAQ｜LevelNote (level surveying field-note app)">
+  <meta property="og:description" content="Free vs Pro, offline use, data storage, CSV export, and more.">
+  <meta property="og:url" content="https://teralab-app.github.io/levelnote/en/faq.html">
+  <meta property="og:image" content="https://teralab-app.github.io/levelnote/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is LevelNote?",
+        "acceptedAnswer": { "@type": "Answer", "text": "LevelNote is an iPhone field-note app that records and auto-calculates level surveying on construction sites. Enter the benchmark elevation (BM) and readings (BS / FS), and it auto-calculates instrument height (IH) and point elevation (EL) with the height-of-instrument method. Built by Teralab." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it free? What’s the difference between Free and Pro?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Survey mode, the survey diagram (simple sketch), saving survey records and CSV export, and the calculator are free. Survey records are unlimited on the free plan. Pro unlocks Setting-out mode, BM (benchmark) management (register / share / import), and multiple sites. The free plan allows only 1 site." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Pro cost?",
+        "acceptedAnswer": { "@type": "Answer", "text": "In the Japan App Store, Pro is ¥100/month (subscription) or ¥1,200 one-time. The one-time purchase never expires. Prices in the US and other regions vary. Check the App Store for the latest pricing in your country." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use it on sites with no signal, or inside tunnels?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. LevelNote works entirely on the device—calculation, recording, and CSV export—with no internet connection." }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is survey data stored? What about when I change devices?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Data is stored only on the device; there is no cloud sync. Deleting the app deletes the data. Export important records as CSV for safekeeping. Registered benchmarks (BM) can be moved to another device as a file with Pro’s share feature." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I open the CSV in Excel?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. CSV is exported as UTF-8 with BOM, so it opens cleanly in Excel without mojibake. Columns include No, BM, BS, IH, FS, and EL, plus any memo or EL offset columns you added." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are units in meters or millimeters?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The app calculates with the numbers you enter, so you can use either meters or millimeters. Keep BM, BS, FS, and EL in the same unit." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I enter inverted-staff readings (e.g. ceilings or underside of beams)?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Use +/- on the keypad to enter a negative reading; EL = IH − FS is applied as usual. The survey diagram also shows an inverted staff." }
+      },
+      {
+        "@type": "Question",
+        "name": "What if I move the instrument mid-survey?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Tap “BM+” at the top right to add a benchmark, then enter the turning-point elevation and the new backsight (BS). Later points are calculated with the new instrument height (IH)." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it support rise-and-fall field notes?",
+        "acceptedAnswer": { "@type": "Answer", "text": "LevelNote uses the height-of-instrument method. Rise-and-fall display is not supported." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there an Android or iPad version?",
+        "acceptedAnswer": { "@type": "Answer", "text": "LevelNote is an iPhone app (iOS 17.0 or later). There is no Android version." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I cancel a subscription?",
+        "acceptedAnswer": { "@type": "Answer", "text": "In the iPhone Settings app, open Apple ID → Subscriptions to cancel. Turn off auto-renew at least 24 hours before the current period ends. If you already purchased, use Restore Purchases in the app to restore Pro." }
+      }
+    ]
+  }
+  </script>
+  <script src="/assets/lang.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/levelnote/en/"><img src="/levelnote/images/icon-256.png" alt="" width="32" height="32">LevelNote</a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="/levelnote/guide/leveling-calculation.html">HI method</a>
+        <a href="/levelnote/guide/setting-out-reading.html">Setting-out reading</a>
+        <a href="/levelnote/en/faq.html">FAQ</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="/levelnote/en/faq.html" data-lang-switch="en" aria-current="page">English</a>
+          <span class="sep">/</span>
+          <a href="/levelnote/faq.html" data-lang-switch="ja">日本語</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <p class="breadcrumb"><a href="/levelnote/en/">LevelNote</a> › FAQ</p>
+    <h1>Frequently asked questions</h1>
+
+    <dl class="faq">
+      <dt>What is LevelNote?</dt>
+      <dd>LevelNote is an iPhone field-note app that records and auto-calculates level surveying on construction sites. Enter the benchmark elevation (BM) and readings (BS / FS), and it auto-calculates instrument height (IH) and point elevation (EL) with the height-of-instrument method. Built by Teralab.</dd>
+
+      <dt>Is it free? What’s the difference between Free and Pro?</dt>
+      <dd>Survey mode, the survey diagram (simple sketch), saving survey records and CSV export, and the calculator are free. Survey records are unlimited on the free plan. Pro unlocks Setting-out mode, BM (benchmark) management (register / share / import), and multiple sites. The free plan allows only 1 site.</dd>
+
+      <dt>How much does Pro cost?</dt>
+      <dd>In the Japan App Store, Pro is ¥100/month (subscription) or ¥1,200 one-time. The one-time purchase never expires. Prices in the US and other regions vary. Check the App Store for the latest pricing in your country.</dd>
+
+      <dt>Can I use it on sites with no signal, or inside tunnels?</dt>
+      <dd>Yes. LevelNote works entirely on the device—calculation, recording, and CSV export—with no internet connection.</dd>
+
+      <dt>Where is survey data stored? What about when I change devices?</dt>
+      <dd>Data is stored only on the device; there is no cloud sync. Deleting the app deletes the data. Export important records as CSV for safekeeping. Registered benchmarks (BM) can be moved to another device as a file with Pro’s share feature.</dd>
+
+      <dt>Can I open the CSV in Excel?</dt>
+      <dd>Yes. CSV is exported as UTF-8 with BOM, so it opens cleanly in Excel without character encoding issues. Columns include No, BM, BS, IH, FS, and EL, plus any memo or EL offset columns you added.</dd>
+
+      <dt>Are units in meters or millimeters?</dt>
+      <dd>The app calculates with the numbers you enter, so you can use either meters or millimeters. Keep BM, BS, FS, and EL in the same unit.</dd>
+
+      <dt>Can I enter inverted-staff readings (e.g. ceilings or underside of beams)?</dt>
+      <dd>Yes. Use +/- on the keypad to enter a negative reading; EL = IH − FS is applied as usual. The survey diagram also shows an inverted staff. See the <a href="/levelnote/guide/leveling-calculation.html">height-of-instrument calculation guide</a> (currently Japanese) for details.</dd>
+
+      <dt>What if I move the instrument mid-survey?</dt>
+      <dd>Tap “BM+” at the top right to add a benchmark, then enter the turning-point elevation and the new backsight (BS). Later points are calculated with the new instrument height (IH).</dd>
+
+      <dt>Does it support rise-and-fall field notes?</dt>
+      <dd>LevelNote uses the height-of-instrument method. Rise-and-fall display is not supported.</dd>
+
+      <dt>Is there an Android or iPad version?</dt>
+      <dd>LevelNote is an iPhone app (iOS 17.0 or later). There is no Android version.</dd>
+
+      <dt>How do I cancel a subscription?</dt>
+      <dd>In the iPhone Settings app, open Apple ID → Subscriptions to cancel. Turn off auto-renew at least 24 hours before the current period ends. If you already purchased, use Restore Purchases in the app to restore Pro.</dd>
+    </dl>
+
+    <p>For questions not listed here, contact us via the <a href="https://wry-raven-43d.notion.site/LevelNote-2c80e22ba505802ca56dcb655d079b08">support page</a>.</p>
+
+    <div class="cta">
+      <p>Paper field notes on your iPhone. Core features are free.</p>
+      <a class="btn" href="https://apps.apple.com/us/app/id6756013665">View on the App Store</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="/levelnote/en/">LevelNote</a></li>
+        <li><a href="/levelnote/guide/leveling-calculation.html">HI method guide</a> <span class="note">(Japanese)</span></li>
+        <li><a href="/levelnote/guide/setting-out-reading.html">Setting-out reading guide</a> <span class="note">(Japanese)</span></li>
+        <li><a href="/">Teralab</a></li>
+      </ul>
+      <p>© 2026 Teralab</p>
+    </div>
+  </footer>
+</body>
+</html>
