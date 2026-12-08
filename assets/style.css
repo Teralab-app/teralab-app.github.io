@@ -215,3 +215,34 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .hero h1 { font-size: 1.6rem; }
   .site-header .container { flex-direction: column; align-items: flex-start; padding-top: 10px; padding-bottom: 10px; }
 }
+
+/* PitchBoard — App Store ヘッダー／UI のシアン〜ティール（LevelNote のオレンジと分離） */
+body.theme-pitchboard {
+  --accent: #1aa0d0;
+  --accent-dark: #0e7aab;
+  --bg-soft: #eef7fb;
+}
+body.theme-pitchboard .hero {
+  background: linear-gradient(180deg, #e6f5fb 0%, #ffffff 72%);
+}
+body.theme-pitchboard .btn {
+  background: linear-gradient(135deg, #2eb8c4 0%, #1289b8 100%);
+  color: #fff;
+}
+body.theme-pitchboard .btn:hover { opacity: 0.9; }
+body.theme-pitchboard .tag {
+  background: #1aa0d0;
+}
+body.theme-pitchboard main h2 {
+  border-bottom-color: #1aa0d0;
+}
+body.theme-pitchboard .summary {
+  border-left-color: #1aa0d0;
+  background: #eef7fb;
+}
+body.theme-pitchboard .cta {
+  background: #eef7fb;
+}
+body.theme-pitchboard .faq dt::before {
+  color: #0e7aab;
+}
