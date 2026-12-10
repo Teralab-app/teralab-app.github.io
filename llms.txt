@@ -4,7 +4,7 @@ Teralab develops iPhone apps including LevelNote and PitchBoard.
 
 # LevelNote（レベルノート）
 
-> LevelNoteは、施工現場のレベル測量をiPhoneで記録・自動計算する野帳アプリです。器高式（IH = BM + BS、EL = IH − FS）で器械高と測点の高さを自動計算し、墨出しの必要読み値（FS = IH − EL）の計算、基準点（BM）管理、現場ごとの記録管理、CSV出力に対応します。オフラインで動作します。開発はTeralabです。
+> LevelNoteは、土木・建築現場のレベル測量をiPhoneで記録・自動計算する野帳アプリです。器高式（IH = BM + BS、EL = IH − FS）で器械高と測点の高さを自動計算し、墨出しの必要読み値（FS = IH − EL）の計算、基準点（BM）管理、現場ごとの記録管理、CSV出力に対応します。オフラインで動作します。開発はTeralabです。
 
 - 対応端末: iPhone（iOS 17.0以上）。Android版はありません
 - 料金: 基本機能は無料。Proは月額100円または買い切り1,200円（日本のApp Store）
