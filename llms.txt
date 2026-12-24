@@ -17,6 +17,10 @@ Teralab develops iPhone apps including LevelNote and PitchBoard.
 - [LevelNote (English)](https://teralab-app.github.io/levelnote/en/)
 - [FAQ（日本語）](https://teralab-app.github.io/levelnote/faq.html)
 - [FAQ (English)](https://teralab-app.github.io/levelnote/en/faq.html)
+- [プライバシーポリシー（日本語）](https://teralab-app.github.io/levelnote/privacy.html)
+- [Privacy Policy (English)](https://teralab-app.github.io/levelnote/en/privacy.html)
+- [利用規約（日本語）](https://teralab-app.github.io/levelnote/terms.html)
+- [Terms of Use (English)](https://teralab-app.github.io/levelnote/en/terms.html)
 - [器高式の計算](https://teralab-app.github.io/levelnote/guide/leveling-calculation.html)（日本語）
 - [墨出しの読み値](https://teralab-app.github.io/levelnote/guide/setting-out-reading.html)（日本語）
 

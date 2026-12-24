@@ -34,6 +34,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/faq.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/faq.html"/>
   </url>
+  <url>
+    <loc>https://teralab-app.github.io/levelnote/privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://teralab-app.github.io/levelnote/en/privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://teralab-app.github.io/levelnote/terms.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/terms.html"/>
+  </url>
+  <url>
+    <loc>https://teralab-app.github.io/levelnote/en/terms.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://teralab-app.github.io/levelnote/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teralab-app.github.io/levelnote/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teralab-app.github.io/levelnote/terms.html"/>
+  </url>
   <url><loc>https://teralab-app.github.io/levelnote/guide/leveling-calculation.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://teralab-app.github.io/levelnote/guide/setting-out-reading.html</loc><lastmod>2026-12-09</lastmod></url>
 
