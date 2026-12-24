@@ -259,3 +259,12 @@ body.theme-pitchboard .cta {
 body.theme-pitchboard .faq dt::before {
   color: #0e7aab;
 }
+
+/* ParkCost — アプリの青。アイコンが白地のため枠を付ける */
+body.theme-parkcost {
+  --accent: #35abe3;
+  --accent-dark: #0b6797;
+  --bg-soft: #eef7fc;
+}
+body.theme-parkcost .brand img { border: 1px solid var(--line); }
+body.theme-parkcost main h2 { border-bottom-color: #35abe3; }
